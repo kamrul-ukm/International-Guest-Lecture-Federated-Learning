@@ -10,26 +10,12 @@ mkhasan@ukm.edu.my · hasankamrul@ieee.org · 27 November 2026
 
 ---
 
-## Contents
+## Slides and labs
 
-| Folder | File | Description |
-|---|---|---|
-| `slides/` | [Federated-Learning-Talk-27November_2026.pdf](slides/Federated-Learning-Talk-27November_2026.pdf) | Lecture slides (68 pages) |
-| `labs/` | [Lab1_Flower_PyTorch_Quickstart_10_Clients.ipynb](labs/Lab1_Flower_PyTorch_Quickstart_10_Clients.ipynb) | Lab 1: Flower PyTorch quickstart with 10 clients (FedAvg, IID) |
-| `labs/` | [Lab2_Dirichlet_NonIID.ipynb](labs/Lab2_Dirichlet_NonIID.ipynb) | Lab 2: non-IID data with a Dirichlet α = 0.1 partition |
-| `labs/` | [Lab3_FedAvg_vs_FedProx.ipynb](labs/Lab3_FedAvg_vs_FedProx.ipynb) | Lab 3: FedAvg vs FedProx (μ = 0.1, 0.5) over 30 rounds |
-| `labs/` | [Lab4_DP_Clipping_Accuracy_Cost.ipynb](labs/Lab4_DP_Clipping_Accuracy_Cost.ipynb) | Lab 4: DP clipping and the accuracy cost of privacy |
-| `labs/` | [FL_Labs_1-4_Complete_Solutions.ipynb](labs/FL_Labs_1-4_Complete_Solutions.ipynb) | All four labs with complete solutions in one notebook |
+**Download the slides and open the labs from the lecture page:**
+### 👉 https://kamrul-ukm.github.io/International-Guest-Lecture-Federated-Learning/
 
-## Open the labs in Google Colab
-
-| Lab | Open |
-|---|---|
-| Lab 1 · Quickstart with 10 clients | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kamrul-ukm/International-Guest-Lecture-Federated-Learning/blob/main/labs/Lab1_Flower_PyTorch_Quickstart_10_Clients.ipynb) |
-| Lab 2 · Dirichlet α = 0.1 (non-IID) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kamrul-ukm/International-Guest-Lecture-Federated-Learning/blob/main/labs/Lab2_Dirichlet_NonIID.ipynb) |
-| Lab 3 · FedAvg vs FedProx | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kamrul-ukm/International-Guest-Lecture-Federated-Learning/blob/main/labs/Lab3_FedAvg_vs_FedProx.ipynb) |
-| Lab 4 · DP clipping | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kamrul-ukm/International-Guest-Lecture-Federated-Learning/blob/main/labs/Lab4_DP_Clipping_Accuracy_Cost.ipynb) |
-| Labs 1–4 · Complete solutions | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kamrul-ukm/International-Guest-Lecture-Federated-Learning/blob/main/labs/FL_Labs_1-4_Complete_Solutions.ipynb) |
+A short feedback and acknowledgement form unlocks the PDF slides, the 5 lab notebooks and their Google Colab links.
 
 **Tip:** in Colab choose *Runtime → Change runtime type → GPU*. Labs 2–4 run 30 rounds per experiment; set `QUICK_MODE = True` for a 10-round first pass.
 
