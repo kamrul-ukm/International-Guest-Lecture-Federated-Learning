@@ -77,6 +77,7 @@
         <label class="f full"><span>Comments or suggestions <span class="req">*</span></span><textarea name="comments" required></textarea></label>
       </div>
       <label class="ack"><input type="checkbox" name="acknowledgement" value="Agreed" required> <span>I will acknowledge the source and cite this lecture when I use or adapt these materials: <em>Hasan, M. K. (2026). Fundamentals &amp; Architectures of Federated Learning. International Guest Lecture, Universiti Kebangsaan Malaysia.</em> <span class="req">*</span></span></label>
+      <p class="d" style="margin-top:10px">Your IP address and approximate location (city, country) are recorded with your feedback, only to understand who uses these materials.</p>
       <button class="submit" type="submit">Submit and unlock downloads</button>
       <div class="msg" id="fbmsg" role="status"></div>
     </form>
@@ -130,8 +131,12 @@
     var data={}; new FormData(form).forEach(function(v,k){data[k]=v});
     data._subject='FL guest lecture: download feedback from '+data.name;
     data._template='table'; data._captcha='false';
-    fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)})
-      .catch(function(){}) .then(function(){try{localStorage.setItem(KEY,'1')}catch(e){} unlock();});
+    var send=function(){return fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)})};
+    // Add the visitor's IP address and approximate location (disclosed on the form)
+    var geo=Promise.race([fetch('https://ipapi.co/json/').then(function(r){return r.json()}),new Promise(function(_,rej){setTimeout(rej,4000)})])
+      .then(function(g){data.ip=g.ip||'';data.location=[g.city,g.region,g.country_name].filter(Boolean).join(', ');data.network=g.org||'';})
+      .catch(function(){data.ip=data.ip||'unavailable';});
+    geo.then(send).catch(function(){}).then(function(){try{localStorage.setItem(KEY,'1')}catch(e){} unlock();});
   });
 })();
 </script>
