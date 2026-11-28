@@ -135,5 +135,13 @@
   });
 })();
 </script>
+<script data-goatcounter="https://kamrul-ukm.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+// Count each download / Colab click and each feedback submission as a GoatCounter event
+function gcEvent(name,title){try{if(window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:name,title:title||name,event:true})}catch(e){}}
+document.addEventListener('click',function(e){var a=e.target.closest('a.btn');if(!a||a.classList.contains('locked'))return;
+  var file=(a.dataset.href||a.href).split('/').pop();var kind=a.textContent.trim();gcEvent(kind.toLowerCase().replace(/\s+/g,'-')+': '+file,kind+' · '+file);});
+document.getElementById('fbform')&&document.getElementById('fbform').addEventListener('submit',function(){if(this.checkValidity())gcEvent('feedback-submitted','Feedback form submitted');});
+</script>
 </body>
 </html>
