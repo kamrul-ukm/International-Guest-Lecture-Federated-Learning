@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use these slides or lab notebooks, please cite them as below."
+title: "Fundamentals & Architectures of Federated Learning: International Guest Lecture (Slides and Hands-on Labs)"
+type: dataset
+authors:
+  - family-names: Hasan
+    given-names: Mohammad Kamrul
+    affiliation: "Centre for Cyber Security, FTSM, Universiti Kebangsaan Malaysia (UKM)"
+    orcid: "https://orcid.org/0000-0001-5511-0205"
+    email: mkhasan@ukm.edu.my
+doi: 10.5281/zenodo.24676919
+version: "1.1"
+date-released: 2026-11-27
+license: CC-BY-4.0
+url: "https://kamrul-ukm.github.io/International-Guest-Lecture-Federated-Learning/"
+repository-code: "https://github.com/kamrul-ukm/International-Guest-Lecture-Federated-Learning"
+keywords: [federated learning, privacy-preserving machine learning, industrial IoT security, differential privacy, Flower]

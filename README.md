@@ -2,6 +2,13 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24676919.svg)](https://doi.org/10.5281/zenodo.24676919)
 
+
+> **📌 Please cite this work if you use it.** If you use, adapt or redistribute these slides or lab notebooks in teaching, research or publications, please cite:
+>
+> Hasan, M. K. (2026). *Fundamentals & Architectures of Federated Learning: International Guest Lecture (Slides and Hands-on Labs)* (v1.1). Zenodo. https://doi.org/10.5281/zenodo.24676919
+>
+> Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): reuse is allowed with attribution. Use GitHub's **"Cite this repository"** button for BibTeX/APA.
+
 ## Fundamentals & Architectures of Federated Learning
 *From FedAvg to privacy-preserving, decentralized and foundation-model FL: theory, architectures, applications and code*
 
@@ -41,5 +48,18 @@ The notebooks use Flower's current Message API (`ClientApp` / `ServerApp` / `str
 - **Part D · Applications & practice:** autonomous vehicles, healthcare, industrial IoT, smart grid; frameworks, Flower code, deployment, labs
 
 ## Citation
-If you use these materials, please cite:
+**Please cite this work if you use it:**
 > Hasan, M. K. (2026). *Fundamentals & Architectures of Federated Learning: International Guest Lecture (Slides and Hands-on Labs)*. Zenodo. https://doi.org/10.5281/zenodo.24676919
+
+**BibTeX**
+```bibtex
+@misc{hasan2026federated,
+  author    = {Hasan, Mohammad Kamrul},
+  title     = {Fundamentals \& Architectures of Federated Learning: International Guest Lecture (Slides and Hands-on Labs)},
+  year      = {2026},
+  version   = {v1.1},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24676919},
+  url       = {https://doi.org/10.5281/zenodo.24676919}
+}
+```
