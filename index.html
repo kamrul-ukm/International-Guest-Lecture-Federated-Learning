@@ -65,7 +65,7 @@
 
   <section class="gate" id="feedback">
     <h2>Feedback &amp; acknowledgement</h2>
-    <p class="lead">The slides and lab notebooks are free to use. Please share brief feedback and acknowledge the source; the download and Colab buttons unlock as soon as you submit.</p>
+    <p class="lead">Please share brief feedback and acknowledge the source. The lab notebooks unlock as soon as you submit; the lecture slides are shared only after the author approves your request.</p>
     <form id="fbform" novalidate>
       <div class="grid">
         <label class="f"><span>Name <span class="req">*</span></span><input name="name" required autocomplete="name"></label>
@@ -74,20 +74,23 @@
         <label class="f"><span>Role <span class="req">*</span></span><select name="role" required><option value="">Select…</option><option>Undergraduate student</option><option>Postgraduate student</option><option>Researcher</option><option>Academic / faculty</option><option>Industry</option><option>Other</option></select></label>
         <div class="f full"><span>How useful was the lecture? <span class="req">*</span></span>
           <div class="stars"><label><input type="radio" name="rating" value="5" required> 5 Excellent</label><label><input type="radio" name="rating" value="4"> 4</label><label><input type="radio" name="rating" value="3"> 3</label><label><input type="radio" name="rating" value="2"> 2</label><label><input type="radio" name="rating" value="1"> 1 Poor</label></div></div>
+        <label class="f">GitHub username (optional, for slide access)<input name="github_username" autocomplete="off" placeholder="e.g. octocat"></label>
+        <label class="f" style="flex-direction:row;align-items:center;gap:8px;margin-top:22px"><input type="checkbox" name="slides_request" value="Yes, requests access to the slides" style="margin:0"> Request access to the lecture slides</label>
         <label class="f full"><span>Comments or suggestions <span class="req">*</span></span><textarea name="comments" required></textarea></label>
       </div>
       <label class="ack"><input type="checkbox" name="acknowledgement" value="Agreed" required> <span>I will acknowledge the source and cite this lecture when I use or adapt these materials: <em>Hasan, M. K. (2026). Fundamentals &amp; Architectures of Federated Learning. International Guest Lecture, Universiti Kebangsaan Malaysia.</em> <span class="req">*</span></span></label>
       <p class="d" style="margin-top:10px">Your IP address and approximate location (city, country) are recorded with your feedback, only to understand who uses these materials.</p>
-      <button class="submit" type="submit">Submit and unlock downloads</button>
+      <button class="submit" type="submit">Submit</button>
       <div class="msg" id="fbmsg" role="status"></div>
     </form>
   </section>
-  <p class="lockhint">🔒 Downloads are locked until you submit the feedback form above.</p>
+  <p class="lockhint">🔒 Lab downloads unlock after you submit the form above; slides are by approved request only.</p>
 
   <h2>Lecture slides</h2>
   <p class="note" style="margin:-4px 0 10px;padding:10px 12px;border-left:3px solid #1a4d8f;background:#f3f7fd"><strong>Please cite this work if you use it.</strong> Archived on Zenodo · DOI: <a href="https://doi.org/10.5281/zenodo.24677076" target="_blank" rel="noopener">10.5281/zenodo.24677076</a> · Cite as: Hasan, M. K. (2026). <em>Fundamentals &amp; Architectures of Federated Learning: International Guest Lecture (Slides)</em>. Zenodo. https://doi.org/10.5281/zenodo.24677076</p>
-  <div class="row"><div><div class="t">Lecture slides (PDF, 68 pages)</div><div class="d">Fundamentals, architectures, advanced topics, applications and labs</div></div>
-    <div class="btns"><a class="btn primary locked" data-href="slides/Federated-Learning-Talk-27November_2026.pdf" href="#feedback" aria-disabled="true" target="_blank" rel="noopener">View PDF</a><a class="btn ghost locked" data-href="slides/Federated-Learning-Talk-27November_2026.pdf" href="#feedback" aria-disabled="true" download>Download</a></div></div>
+  <div class="row"><div><div class="t">Lecture slides (PDF, 68 pages)</div><div class="d">Watermarked; access approved by the author on request</div></div>
+    <div class="btns"><a class="btn primary" href="#feedback">Request access</a></div></div>
+  <p class="note">🔐 <strong>Slides are available on request only.</strong> Tick “Request access to the lecture slides” in the form above. After the author approves your request, you will receive access by email (or as a read-only collaborator on GitHub if you give your GitHub username). Zenodo users can also request access on the <a href="https://doi.org/10.5281/zenodo.24677076" target="_blank" rel="noopener">Zenodo record</a>.</p>
 
   <h2>Hands-on labs (Google Colab)</h2>
   <div class="row"><div><div class="t">Lab 1 · Flower PyTorch quickstart with 10 clients</div><div class="d">FedAvg on CIFAR-10 with an IID split</div></div>
@@ -120,7 +123,7 @@
     document.body.classList.add('unlocked');
     document.querySelectorAll('a.locked').forEach(function(a){a.href=a.dataset.href;a.classList.remove('locked');a.removeAttribute('aria-disabled');});
     gate.classList.add('ok');
-    gate.innerHTML='<h2>Thank you!</h2><p class="lead">Your feedback has been received. The slides and labs below are now unlocked.</p>';
+    gate.innerHTML='<h2>Thank you!</h2><p class="lead">Your feedback has been received. The lab notebooks below are now unlocked. If you requested the slides, the author will review your request and reply by email.</p>';
   }
   var done=false; try{done=localStorage.getItem(KEY)==='1'}catch(e){}
   if(done){unlock();return;}
@@ -130,7 +133,7 @@
     if(!form.checkValidity()){form.reportValidity();return;}
     var btn=form.querySelector('button'); btn.disabled=true; msg.textContent='Sending…';
     var data={}; new FormData(form).forEach(function(v,k){data[k]=v});
-    data._subject='FL guest lecture: download feedback from '+data.name;
+    data._subject=(data.slides_request?'SLIDES ACCESS REQUEST + feedback from ':'FL guest lecture: feedback from ')+data.name;
     data._template='table'; data._captcha='false';
     var send=function(){return fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)})};
     // Add the visitor's IP address and approximate location (disclosed on the form)

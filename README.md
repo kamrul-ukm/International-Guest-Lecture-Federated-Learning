@@ -24,7 +24,9 @@ mkhasan@ukm.edu.my · hasankamrul@ieee.org · 27 November 2026
 **Download the slides and open the labs from the lecture page:**
 ### 👉 https://kamrul-ukm.github.io/International-Guest-Lecture-Federated-Learning/
 
-A short feedback and acknowledgement form unlocks the PDF slides, the 5 lab notebooks and their Google Colab links.
+A short feedback and acknowledgement form unlocks the 5 lab notebooks and their Google Colab links.
+
+**🔐 Slides: by request only.** The lecture slides are not stored in this public repository. Request access through the form on the lecture page (or on the [Zenodo record](https://doi.org/10.5281/zenodo.24677076)); after the author approves, access is given by email or as a read-only collaborator on a private GitHub repository.
 
 **Tip:** in Colab choose *Runtime → Change runtime type → GPU*. Labs 2–4 run 30 rounds per experiment; set `QUICK_MODE = True` for a 10-round first pass.
 
