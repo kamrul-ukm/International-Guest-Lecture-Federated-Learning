@@ -3,13 +3,28 @@
   "title": "Fundamentals & Architectures of Federated Learning: International Guest Lecture (Slides and Hands-on Labs)",
   "publication_date": "2026-11-27",
   "creators": [
-    {"name": "Hasan, Mohammad Kamrul", "affiliation": "Universiti Kebangsaan Malaysia", "orcid": "0000-0001-5511-0205"}
+    {
+      "name": "Hasan, Mohammad Kamrul",
+      "affiliation": "Universiti Kebangsaan Malaysia",
+      "orcid": "0000-0001-5511-0205"
+    }
   ],
-  "description": "<p>Lecture slides (68 pages) and four hands-on Google Colab lab notebooks for the International Guest Lecture <em>Fundamentals &amp; Architectures of Federated Learning</em>, delivered on 27 November 2026 for Universitas Padjadjaran (AIDA) in collaboration with the Indonesian Association for Pattern Recognition (INAPR) and the AI Research Consortium, LLDIKTI Region IV.</p><p>The lecture covers federated learning from fundamentals to advanced topics: the FedAvg optimization objective, non-IID data, FedProx and SCAFFOLD, client-server, hierarchical, peer-to-peer, blockchain-enabled and split-learning architectures, differential privacy and secure aggregation, poisoning attacks and robust aggregation, and applications in autonomous vehicles, healthcare, industrial IoT and smart grids. The labs use the Flower framework: (1) a 10-client PyTorch quickstart, (2) a Dirichlet alpha = 0.1 non-IID partition, (3) FedAvg vs FedProx, and (4) differential-privacy clipping and its accuracy cost.</p><p>Lecture page: https://kamrul-ukm.github.io/International-Guest-Lecture-Federated-Learning/</p>",
+  "description": "<p><strong>Please cite this work if you use it:</strong> Hasan, M. K. (2026). <em>Fundamentals &amp; Architectures of Federated Learning: International Guest Lecture (Slides and Hands-on Labs)</em>. Zenodo. https://doi.org/10.5281/zenodo.24675424</p><p>Lecture slides (68 pages) and four hands-on Google Colab lab notebooks for the International Guest Lecture <em>Fundamentals &amp; Architectures of Federated Learning</em>, delivered on 27 November 2026 for Universitas Padjadjaran (AIDA) in collaboration with the Indonesian Association for Pattern Recognition (INAPR) and the AI Research Consortium, LLDIKTI Region IV.</p><p>The lecture covers federated learning from fundamentals to advanced topics: the FedAvg optimization objective, non-IID data, FedProx and SCAFFOLD, client-server, hierarchical, peer-to-peer, blockchain-enabled and split-learning architectures, differential privacy and secure aggregation, poisoning attacks and robust aggregation, and applications in autonomous vehicles, healthcare, industrial IoT and smart grids. The labs use the Flower framework: (1) a 10-client PyTorch quickstart, (2) a Dirichlet alpha = 0.1 non-IID partition, (3) FedAvg vs FedProx, and (4) differential-privacy clipping and its accuracy cost.</p><p>Lecture page: https://kamrul-ukm.github.io/International-Guest-Lecture-Federated-Learning/</p>",
   "license": "cc-by-4.0",
   "language": "eng",
-  "keywords": ["Federated learning", "Privacy-preserving machine learning", "Distributed machine learning", "Industrial IoT security", "Differential privacy", "Flower framework"],
+  "keywords": [
+    "Federated learning",
+    "Privacy-preserving machine learning",
+    "Distributed machine learning",
+    "Industrial IoT security",
+    "Differential privacy",
+    "Flower framework"
+  ],
   "related_identifiers": [
-    {"identifier": "https://kamrul-ukm.github.io/International-Guest-Lecture-Federated-Learning/", "relation": "isDocumentedBy", "resource_type": "other"}
+    {
+      "identifier": "https://kamrul-ukm.github.io/International-Guest-Lecture-Federated-Learning/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    }
   ]
 }
