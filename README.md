@@ -1,5 +1,7 @@
 # INTERNATIONAL GUEST LECTURE: FEDERATED LEARNING
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24675425.svg)](https://doi.org/10.5281/zenodo.24675425)
+
 ## Fundamentals & Architectures of Federated Learning
 *From FedAvg to privacy-preserving, decentralized and foundation-model FL: theory, architectures, applications and code*
 
@@ -40,4 +42,4 @@ The notebooks use Flower's current Message API (`ClientApp` / `ServerApp` / `str
 
 ## Citation
 If you use these materials, please cite:
-> Hasan, M. K. (2026). *Fundamentals & Architectures of Federated Learning*. International Guest Lecture, 27 November 2026. Universiti Kebangsaan Malaysia.
+> Hasan, M. K. (2026). *Fundamentals & Architectures of Federated Learning: International Guest Lecture (Slides and Hands-on Labs)*. Zenodo. https://doi.org/10.5281/zenodo.24675425
